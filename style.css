@@ -36,3 +36,15 @@ footer.site { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: va
 footer.site .cols { display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
 footer.site a { margin-right: 1rem; }
 @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .steps { grid-template-columns: 1fr; } nav a { margin: 0 1rem 0 0; } }
+
+/* Gift section: text beside a mock text-message preview */
+.gift { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.2rem, 4vw, 2.2rem); margin: 0 0 3rem; }
+.gift h2 { margin-top: 0; }
+.checks { list-style: none; padding: 0; margin: 1rem 0 0; }
+.checks li { padding-left: 1.7em; position: relative; margin: .35rem 0; }
+.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--leaf); font-weight: 700; }
+.phone { margin: 0; justify-self: center; width: min(100%, 260px); background: var(--paper-2); border-radius: 28px; padding: 1rem; text-align: center; box-shadow: 0 14px 40px rgba(31, 45, 34, .12); }
+.phone .bubble { background: var(--leaf); color: #fff; border-radius: 18px 18px 4px 18px; padding: .55em .9em; margin: 0 0 .8rem auto; width: fit-content; max-width: 90%; font-size: .95rem; }
+.phone img { width: 100%; aspect-ratio: 1; border-radius: 16px; display: block; }
+.phone figcaption { font: 600 1rem var(--serif); margin-top: .6rem; color: var(--ink); }
+@media (max-width: 720px) { .gift { grid-template-columns: 1fr; } }
